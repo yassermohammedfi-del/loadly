@@ -273,6 +273,31 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
 .btn{position:relative;overflow:hidden}
 .dl-fill{position:absolute;inset-block:0;inset-inline-start:0;width:0;background:currentColor;opacity:.15;pointer-events:none;transition:width .18s linear;border-radius:inherit}
 .dl-label,.btn>svg{position:relative;z-index:1}
+/* ---------- Play Protect install help ---------- */
+.pp-band{padding-top:34px}
+.pp-card{background:var(--cream-2);border:1px solid rgba(34,48,60,.08);border-radius:var(--r);padding:30px;box-shadow:var(--shadow-soft)}
+.pp-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
+.pp-steps{list-style:none;margin:0;padding:0;counter-reset:pp}
+.pp-steps li{position:relative;padding-inline-start:52px;margin-bottom:18px}
+.pp-steps li:last-child{margin-bottom:0}
+.pp-steps li::before{
+  counter-increment:pp;content:counter(pp);
+  position:absolute;inset-inline-start:0;top:2px;width:36px;height:36px;border-radius:12px;
+  background:var(--blue-soft);color:var(--blue-deep);display:grid;place-items:center;font-weight:900;
+}
+.pp-steps h3{font-size:1rem;margin-bottom:4px}
+.pp-steps p{color:var(--navy-soft);font-size:.92rem}
+.pp-steps .k{display:inline-block;background:#fff;border:1px solid rgba(34,48,60,.16);border-radius:8px;padding:0 8px;font-weight:800;color:var(--navy);font-size:.9rem}
+.pp-shots{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pp-shot{margin:0}
+.pp-ph{
+  aspect-ratio:9/16;border:1.5px dashed rgba(11,39,76,.22);border-radius:16px;background:rgba(255,255,255,.6);
+  display:grid;place-content:center;gap:2px;text-align:center;color:#8A98A4;font-size:.72rem;font-weight:700;
+}
+.pp-ph img{width:100%;height:100%;object-fit:cover;border-radius:15px}
+.pp-shot figcaption{font-size:.72rem;color:var(--navy-soft);text-align:center;margin-top:6px;font-weight:700}
+.pp-note{margin-top:22px;background:#FFF6DC;border:1px solid rgba(242,193,78,.6);border-radius:14px;padding:12px 14px;font-size:.84rem;color:#7A5A12;font-weight:700}
+@media (max-width:900px){.pp-grid{grid-template-columns:1fr;gap:22px}.pp-card{padding:22px}}
 </style>
 <script type="application/ld+json">
 {
@@ -519,6 +544,50 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
     <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:-2px">
       <path d="M0,40 C260,88 520,10 780,34 C1040,58 1240,84 1440,44 L1440,90 L0,90 Z" fill="#F7F2E8"/>
     </svg>
+  </section>
+
+  <!-- PLAY PROTECT HELP -->
+  <section id="playprotect" class="pp-band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>لو جوجل قالك التطبيق مش آمن</h2>
+        <p>رسالة Play Protect بتظهر مع أي APK مش من المتجر. مش محتاجة تقفل حماية الجهاز، بس كام خطوة صغيرة والتثبيت هيكمل.</p>
+      </div>
+      <div class="pp-card">
+        <div class="pp-grid">
+          <ol class="pp-steps">
+            <li>
+              <h3>افتح الملف اللي نزّلته</h3>
+              <p>من الإشعار اللي فوق، أو من مجلد التنزيلات في الموبايل.</p>
+            </li>
+            <li>
+              <h3>اضغط «تثبيت»</h3>
+              <p>لو ظهرت رسالة «تطبيق غير معروف»، اضغط «الإعدادات» وجرّب تسمح بالتحميل من المصدر ده، وبعدها ارجع للشاشة اللي فاتت.</p>
+            </li>
+            <li>
+              <h3>لو ظهر تحذير Play Protect، اضغط «تثبيت على أي حال»</h3>
+              <!-- TODO: exact prompt wording + screenshots pending from build agent -->
+              <p>ده مش خطأ في التطبيق، ده تحذير قياسي لأي تطبيق مش من المتجر. اضغط <span class="k">تثبيت على أي حال</span>، مش «إلغاء».</p>
+            </li>
+            <li>
+              <h3>بعدها اضغط «تثبيت»</h3>
+              <p>هيرجع لك زر التثبيت عادي، اضغطه، وبعد ما يخلص افتح التطبيق وامنحه صلاحية «إمكانية الوصول» عشان يقرا الرابط اللي نسخته.</p>
+            </li>
+          </ol>
+          <div class="pp-shots">
+            <figure class="pp-shot">
+              <div class="pp-ph"><span>صورة الشاشة</span><span>بتتحط هنا</span></div>
+              <figcaption>رسالة «تطبيق غير معروف»</figcaption>
+            </figure>
+            <figure class="pp-shot">
+              <div class="pp-ph"><span>صورة الشاشة</span><span>بتتحط هنا</span></div>
+              <figcaption>تحذير Play Protect</figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="pp-note">متقفلش Play Protect من إعدادات الجهاز. الموافقة على التثبيت ده بس هي اللي محتاجها.</p>
+      </div>
+    </div>
   </section>
 
   <!-- AD SLOT 2 (placeholder, no ad script) -->
