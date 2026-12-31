@@ -245,6 +245,34 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
   .hero{padding-top:30px}
   .hero-cta .btn{width:100%}
 }
+/* ---------- promo gallery (right under the hero) ---------- */
+.promo-band{background:#E7EEF5;padding:34px 0 0;position:relative}
+.promo-band .section-head{margin-bottom:26px}
+.promo{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;align-items:start}
+.promo figure{margin:0;border-radius:18px;overflow:hidden;background:#fff;border:1px solid rgba(11,39,76,.06);box-shadow:0 18px 34px -22px rgba(11,39,76,.55)}
+.promo img{display:block;width:100%;height:auto}
+.promo-band .wave{margin-top:32px}
+@media (max-width:900px){
+  .promo{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 4px 14px;margin-inline:-4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .promo::-webkit-scrollbar{display:none}
+  .promo figure{flex:0 0 72%;scroll-snap-align:center}
+}
+@media (max-width:560px){.promo figure{flex:0 0 78%}}
+
+/* ---------- ad slots: placeholder only, no ad network script ---------- */
+.ad-wrap{padding:30px 0}
+.ad-slot{
+  height:90px;max-width:728px;margin-inline:auto;border-radius:14px;
+  border:1.5px dashed rgba(11,39,76,.22);background:rgba(255,255,255,.55);
+  display:flex;align-items:center;justify-content:center;
+  color:#8A98A4;font-size:.8rem;font-weight:700;
+}
+@media (max-width:560px){.ad-wrap{padding:22px 0}.ad-slot{height:60px;font-size:.74rem}}
+
+/* ---------- download progress ---------- */
+.btn{position:relative;overflow:hidden}
+.dl-fill{position:absolute;inset-block:0;inset-inline-start:0;width:0;background:currentColor;opacity:.15;pointer-events:none;transition:width .18s linear;border-radius:inherit}
+.dl-label,.btn>svg{position:relative;z-index:1}
 </style>
 <script type="application/ld+json">
 {
@@ -293,7 +321,8 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
         <div class="hero-cta">
           <a class="btn btn-primary" id="heroDownload" href="Loadly.apk" download="Loadly.apk">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
-            تحميل Loadly
+            <span class="dl-label" data-label="تحميل Loadly">تحميل Loadly</span>
+            <span class="dl-fill" aria-hidden="true"></span>
           </a>
           <a class="btn btn-ghost" href="#screens">شوف الشاشات</a>
         </div>
@@ -312,6 +341,26 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
     </div>
     <svg class="wave wave-top" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
       <path d="M0,58 C200,110 400,6 640,34 C880,62 1120,108 1440,60 L1440,110 L0,110 Z" fill="#E7EEF5"/>
+    </svg>
+  </section>
+
+  <!-- PROMO GALLERY (directly under the app/hero block) -->
+  <section id="screens" class="promo-band">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>التطبيق من جوه</h2>
+        <p>واجهة عربية بالكامل، بسيطة، وكل حاجة على بعد ضغطة.</p>
+      </div>
+      <div class="promo">
+        <figure><img src="promo-1.webp" width="800" height="1421" loading="eager" decoding="sync" alt="إشعار Loadly بيظهر لحظة نسخ رابط، وفيه اختيار تحميل الصوت أو الفيديو"></figure>
+        <figure><img src="promo-2.webp" width="800" height="1421" loading="lazy" decoding="sync" alt="شاشة إعدادات Loadly والأذونات"></figure>
+        <figure><img src="promo-3.webp" width="800" height="1421" loading="lazy" decoding="sync" alt="مشغل الموسيقى في Loadly"></figure>
+        <figure><img src="promo-4.webp" width="800" height="1421" loading="lazy" decoding="sync" alt="شريط تقدم التحميل السريع في Loadly"></figure>
+        <figure><img src="promo-5.webp" width="800" height="1421" loading="lazy" decoding="sync" alt="مكتبة الفيديوهات المحمّلة في Loadly"></figure>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,44 C260,90 520,14 780,38 C1040,62 1240,86 1440,46 L1440,90 L0,90 Z" fill="#FDF5E8"/>
     </svg>
   </section>
 
@@ -384,99 +433,10 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
     </div>
   </section>
 
-  <!-- SCREENS -->
-  <section id="screens" class="screens-band">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>التطبيق من جوه</h2>
-        <p>واجهة عربية بالكامل، بسيطة، وكل حاجة على بعد ضغطة.</p>
-      </div>
-      <div class="phones">
-
-        <!-- HOME -->
-        <div>
-          <div class="phone">
-            <div class="screen">
-              <div class="notch"></div>
-              <div class="scr-head">
-                <div class="row"><span>⚙</span><span>Loadly</span><span class="chip"><span class="dot"></span> شغال</span></div>
-              </div>
-              <div class="scr-body">
-                <div class="card">
-                  <div class="lbl">آخر رابط تم نسخه:</div>
-                  <div class="url">youtube.com/watch?v=…</div>
-                  <div class="pills"><span class="pill">تحميل فيديو</span><span class="pill alt">تحميل صوت</span></div>
-                </div>
-                <div class="field">الصق الرابط هنا…</div>
-                <div class="bigbtn">تحميل</div>
-                <div class="mini-title">آخر ٣ تحميلات <span>شوف الكل</span></div>
-                <div class="thumbs"><div class="thumb"></div><div class="thumb t2"></div><div class="thumb t3"></div></div>
-                <div class="mini-title">السجل الحديث</div>
-                <div class="logrow"><div class="ic"></div><div class="tx">youtube.com/watch?v=…</div></div>
-                <div class="logrow"><div class="ic"></div><div class="tx">fb.watch/…</div></div>
-              </div>
-              <div class="tabbar"><span>الموسيقى</span><span class="on">الفيديوهات</span></div>
-            </div>
-          </div>
-          <div class="phone-cap">الرئيسية</div>
-        </div>
-
-        <!-- MUSIC -->
-        <div>
-          <div class="phone">
-            <div class="screen">
-              <div class="notch"></div>
-              <div class="scr-head">
-                <div class="row"><span>←</span><span>الموسيقى</span><span>⋮</span></div>
-              </div>
-              <div class="scr-body">
-                <div class="album">
-                  <div class="t">الصوتيات</div>
-                  <div class="s">٤ ملفات · ١٨ دقيقة</div>
-                </div>
-                <div class="card" style="padding:8px 10px">
-                  <div class="track"><span class="play"></span><span class="nm">مقطع صوتي ١</span><span class="du">3:42</span></div>
-                  <div class="track"><span class="play"></span><span class="nm">مقطع صوتي ٢</span><span class="du">4:05</span></div>
-                  <div class="track"><span class="play"></span><span class="nm">مقطع صوتي ٣</span><span class="du">2:58</span></div>
-                  <div class="track"><span class="play"></span><span class="nm">مقطع صوتي ٤</span><span class="du">3:20</span></div>
-                </div>
-              </div>
-              <div class="tabbar"><span class="on">الموسيقى</span><span>الفيديوهات</span></div>
-            </div>
-          </div>
-          <div class="phone-cap">الموسيقى</div>
-        </div>
-
-        <!-- VIDEOS -->
-        <div>
-          <div class="phone">
-            <div class="screen">
-              <div class="notch"></div>
-              <div class="scr-head">
-                <div class="row"><span>←</span><span>الفيديوهات</span><span>⋮</span></div>
-              </div>
-              <div class="scr-body">
-                <div class="vgrid">
-                  <div class="vcell"><div class="v"></div><div class="cap">فيديو ١</div></div>
-                  <div class="vcell"><div class="v"></div><div class="cap">فيديو ٢</div></div>
-                  <div class="vcell"><div class="v"></div><div class="cap">فيديو ٣</div></div>
-                  <div class="vcell"><div class="v"></div><div class="cap">فيديو ٤</div></div>
-                </div>
-                <div class="mini-title">آخر إضافة <span>شوف الكل</span></div>
-                <div class="logrow"><div class="ic"></div><div class="tx">youtube.com/watch?v=…</div></div>
-              </div>
-              <div class="tabbar"><span>الموسيقى</span><span class="on">الفيديوهات</span></div>
-            </div>
-          </div>
-          <div class="phone-cap">الفيديوهات</div>
-        </div>
-
-      </div>
-    </div>
-    <svg class="wave" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true" style="margin-top:50px">
-      <path d="M0,60 C240,6 480,100 720,72 C960,44 1200,4 1440,54 L1440,110 L0,110 Z" fill="#F7F2E8"/>
-    </svg>
-  </section>
+  <!-- AD SLOT 1 (placeholder, no ad script) -->
+  <div class="wrap ad-wrap">
+    <div class="ad-slot">مساحة إعلان</div>
+  </div>
 
   <!-- INSTALL -->
   <section id="install">
@@ -547,7 +507,8 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
       <p class="sub">ملف واحد، تثبيت مباشر، ومفيش حساب بتعمله. أندرويد ٧ وأحدث.</p>
       <a class="btn btn-primary" id="bigDownload" href="Loadly.apk" download="Loadly.apk">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
-        تحميل Loadly
+        <span class="dl-label" data-label="تحميل Loadly">تحميل Loadly</span>
+        <span class="dl-fill" aria-hidden="true"></span>
       </a>
       <div class="dl-meta">
         <span id="dlVersion">الإصدار 1.0.2</span>
@@ -559,6 +520,11 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
       <path d="M0,40 C260,88 520,10 780,34 C1040,58 1240,84 1440,44 L1440,90 L0,90 Z" fill="#F7F2E8"/>
     </svg>
   </section>
+
+  <!-- AD SLOT 2 (placeholder, no ad script) -->
+  <div class="wrap ad-wrap">
+    <div class="ad-slot">مساحة إعلان</div>
+  </div>
 
 </main>
 
@@ -584,6 +550,74 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 
+// Real download progress: counts the bytes that actually arrive, shows the percentage,
+// and only saves the file when it reaches 100%. No timer, no fake bar.
+// If JavaScript is off or fails, the plain href + download attribute still works.
+(function(){
+  var buttons = [document.getElementById('heroDownload'), document.getElementById('bigDownload')].filter(Boolean);
+  var busy = false;
+
+  function fillOf(btn){ return btn.querySelector('.dl-fill'); }
+  function labelOf(btn){ return btn.querySelector('.dl-label'); }
+  function paint(btn, pct, text){
+    var f = fillOf(btn); if (f) f.style.width = pct + '%';
+    var l = labelOf(btn); if (l && text) l.textContent = text;
+  }
+  function restore(btn){
+    var f = fillOf(btn); if (f) f.style.width = '0%';
+    var l = labelOf(btn); if (l) l.textContent = (l.getAttribute('data-label') || 'تحميل Loadly');
+  }
+
+  function track(e){
+    var btn = e.currentTarget;
+    var url = btn.getAttribute('href');
+    if (!url || !window.fetch || !window.ReadableStream || !window.Blob || !window.URL || !URL.createObjectURL) return;
+    e.preventDefault();
+    if (busy) return;
+    busy = true;
+    paint(btn, 0, 'بيبدأ…');
+
+    fetch(url, {cache: 'no-store'}).then(function(res){
+      if (!res.ok || !res.body) throw new Error('no-stream');
+      var total = parseInt(res.headers.get('content-length') || '0', 10) || 0;
+      var reader = res.body.getReader();
+      var chunks = [];
+      var received = 0;
+
+      function step(){
+        return reader.read().then(function(r){
+          if (r.done) return;
+          chunks.push(r.value);
+          received += r.value.length;
+          var pct = total ? Math.min(99, Math.round(received / total * 100)) : 0;
+          paint(btn, pct, total ? 'بينزل… ' + pct + '%' : 'بينزل…');
+          return step();
+        });
+      }
+
+      return step().then(function(){
+        // 100% reached: now, and only now, hand the file to the browser.
+        var blob = new Blob(chunks, {type: 'application/vnd.android.package-archive'});
+        var objUrl = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = objUrl;
+        a.download = 'Loadly.apk';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function(){ URL.revokeObjectURL(objUrl); }, 120000);
+        paint(btn, 100, 'تم التحميل ✓');
+        setTimeout(function(){ restore(btn); }, 4000);
+      });
+    }).catch(function(){
+      restore(btn);
+      window.location.href = url;   // same result as the no-JS path
+    }).then(function(){ busy = false; });
+  }
+
+  buttons.forEach(function(b){ b.addEventListener('click', track); });
+})();
+
 // Keep the download honest: if the APK is not in place yet, say so instead of serving a 404.
 (function(){
   var links = [document.getElementById('heroDownload'), document.getElementById('bigDownload')];
@@ -608,7 +642,8 @@ document.getElementById('year').textContent = new Date().getFullYear();
       a.setAttribute('aria-disabled','true');
     });
     var big = document.getElementById('bigDownload');
-    if (big) big.lastChild.textContent = ' التحميل بيتجهّز';
+    var bl = big && big.querySelector('.dl-label');
+    if (bl) bl.textContent = 'التحميل بيتجهّز';
     document.getElementById('dlVersion').textContent = 'الإصدار —';
     document.getElementById('dlSha').textContent = 'هيتحط أول ما النسخة تنزل';
   });
