@@ -734,8 +734,9 @@ document.getElementById('year').textContent = new Date().getFullYear();
     if (r.ok) {
       var len = r.headers.get('content-length');
       if (len) {
-        var kb = Math.round(parseInt(len,10)/1024);
-        var human = kb >= 1024 ? (kb/1024).toFixed(2) + ' م.ب' : kb + ' ك.ب';
+        var bytes = parseInt(len,10);
+        var kb = Math.round(bytes/1024);
+        var human = bytes >= 1048576 ? (bytes/1048576).toFixed(2) + ' م.ب' : kb + ' ك.ب';
         document.getElementById('dlSize').textContent = 'الحجم ' + human;
         document.getElementById('heroSize').textContent = human + ' · APK';
       }
