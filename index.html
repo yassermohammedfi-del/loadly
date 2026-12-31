@@ -543,7 +543,6 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
   <!-- DOWNLOAD -->
   <section id="download" class="download">
     <div class="wrap download-inner">
-      <div class="preview-flag" id="previewFlag">نسخة تجريبية · النسخة النهائية بتنزل قريب</div>
       <h2>نزّل Loadly دلوقتي</h2>
       <p class="sub">ملف واحد، تثبيت مباشر، ومفيش حساب بتعمله. أندرويد ٧ وأحدث.</p>
       <a class="btn btn-primary" id="bigDownload" href="Loadly.apk" download="Loadly.apk">
@@ -551,9 +550,9 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
         تحميل Loadly
       </a>
       <div class="dl-meta">
-        <span id="dlVersion">الإصدار 2.3</span>
-        <span id="dlSize">الحجم 122 ك.ب</span>
-        <span>SHA-256: <code id="dlSha">a8bcbbd84b342a11507103e7131e03b40eff13054b0b52501b879267ba5104cb</code></span>
+        <span id="dlVersion">الإصدار 1.0.0</span>
+        <span id="dlSize">الحجم 6.2 م.ب</span>
+        <span>SHA-256: <code id="dlSha">a781b0d85b9d073d947d9960fa41eb9e0a6a9e148f67b8304426af8914d3f886</code></span>
       </div>
     </div>
     <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:-2px">
@@ -593,8 +592,9 @@ document.getElementById('year').textContent = new Date().getFullYear();
       var len = r.headers.get('content-length');
       if (len) {
         var kb = Math.round(parseInt(len,10)/1024);
-        document.getElementById('dlSize').textContent = 'الحجم ' + kb + ' ك.ب';
-        document.getElementById('heroSize').textContent = kb + ' ك.ب · APK';
+        var human = kb >= 1024 ? (kb/1024).toFixed(1) + ' م.ب' : kb + ' ك.ب';
+        document.getElementById('dlSize').textContent = 'الحجم ' + human;
+        document.getElementById('heroSize').textContent = human + ' · APK';
       }
     } else {
       throw new Error('missing');
