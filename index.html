@@ -347,7 +347,7 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
         <h1>انسخ الرابط،<br><span class="hl">Loadly</span> هيحمّله.</h1>
         <p class="lead">فيديو أو صوت، من أي تطبيق. Loadly بيقرا آخر رابط نسخته ويسألك تحمّله إيه، وانت مش سايب مكانك.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" id="heroDownload" href="Loadly-1.0.0.apk" download="Loadly.apk">
+          <a class="btn btn-primary" id="heroDownload" href="Loadly.apk" download="Loadly.apk">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
             <span class="dl-label" data-label="تحميل Loadly">تحميل Loadly</span>
             <span class="dl-fill" aria-hidden="true"></span>
@@ -540,15 +540,15 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
     <div class="wrap download-inner">
       <h2>نزّل Loadly دلوقتي</h2>
       <p class="sub">ملف واحد، تثبيت مباشر، ومفيش حساب بتعمله. أندرويد ٧ وأحدث.</p>
-      <a class="btn btn-primary" id="bigDownload" href="Loadly-1.0.0.apk" download="Loadly.apk">
+      <a class="btn btn-primary" id="bigDownload" href="Loadly.apk" download="Loadly.apk">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
         <span class="dl-label" data-label="تحميل Loadly">تحميل Loadly</span>
         <span class="dl-fill" aria-hidden="true"></span>
       </a>
       <div class="dl-meta">
-        <span id="dlVersion">الإصدار 1.0.0</span>
-        <span id="dlSize">الحجم 6.41 م.ب</span>
-        <span>SHA-256: <code id="dlSha">24bbd3fbc215d0917e61b39c85f16c826748238395308ad7e1f2d30a82e8c45a</code></span>
+        <span id="dlVersion">الإصدار 1.0.2</span>
+        <span id="dlSize">الحجم 3.8 م.ب</span>
+        <span>SHA-256: <code id="dlSha">f792ac693756ff368749a0d139867f9f577c9cb6ec133a6a7f1c1418099bc425</code></span>
       </div>
     </div>
     <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:-2px">
@@ -729,7 +729,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Keep the download honest: if the APK is not in place yet, say so instead of serving a 404.
 (function(){
   var links = [document.getElementById('heroDownload'), document.getElementById('bigDownload')];
-  fetch('Loadly-1.0.0.apk', {method:'HEAD'}).then(function(r){
+  fetch('Loadly.apk', {method:'HEAD'}).then(function(r){
     if (r.ok) {
       var len = r.headers.get('content-length');
       if (len) {
