@@ -348,7 +348,7 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
         <h1>انسخ الرابط،<br><span class="hl">Loadly</span> هيحمّله.</h1>
         <p class="lead">فيديو أو صوت، من أي تطبيق. Loadly بيقرا آخر رابط نسخته ويسألك تحمّله إيه، وانت مش سايب مكانك. بتدخل بجوجل مرة واحدة، وبعدها كل حاجة تحمّلها بتفضل مربوطة بحسابك.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" id="heroDownload" href="Loadly-2.5.0-vc45.apk" download="Loadly.apk">
+          <a class="btn btn-primary" id="heroDownload" href="Loadly-2.5.1-vc46.apk" download="Loadly.apk">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
             <span class="dl-label" data-label="تحميل Loadly">تحميل Loadly</span>
             <span class="dl-fill" aria-hidden="true"></span>
@@ -560,15 +560,15 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
     <div class="wrap download-inner">
       <h2>نزّل Loadly دلوقتي</h2>
       <p class="sub">ملف واحد، تثبيت مباشر. بتدخل بجوجل مرة واحدة، وكل اللي تحمّله بيفضل على حسابك. أندرويد ٧ وأحدث.</p>
-      <a class="btn btn-primary" id="bigDownload" href="Loadly-2.5.0-vc45.apk" download="Loadly.apk">
+      <a class="btn btn-primary" id="bigDownload" href="Loadly-2.5.1-vc46.apk" download="Loadly.apk">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
         <span class="dl-label" data-label="تحميل Loadly">تحميل Loadly</span>
         <span class="dl-fill" aria-hidden="true"></span>
       </a>
       <div class="dl-meta">
-        <span id="dlVersion">الإصدار 2.5.0</span>
-        <span id="dlSize">الحجم 7.85 م.ب</span>
-        <span>SHA-256: <code id="dlSha">ddeefb463ef8b9a3af59ff4d61e9be81da41cec91a2e602fb5c4021de73966ef</code></span>
+        <span id="dlVersion">الإصدار 2.5.1</span>
+        <span id="dlSize">الحجم 7.86 م.ب</span>
+        <span>SHA-256: <code id="dlSha">c8e5520865212fa1439f3b1e30ce139e088c47624c91f14a74e48ac47ebb511a</code></span>
       </div>
     </div>
     <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:-2px">
@@ -749,7 +749,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Keep the download honest: if the APK is not in place yet, say so instead of serving a 404.
 (function(){
   var links = [document.getElementById('heroDownload'), document.getElementById('bigDownload')];
-  fetch('Loadly-2.5.0-vc45.apk', {method:'HEAD'}).then(function(r){
+  fetch('Loadly-2.5.1-vc46.apk', {method:'HEAD'}).then(function(r){
     if (r.ok) {
       var len = r.headers.get('content-length');
       if (len) {
