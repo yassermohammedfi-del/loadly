@@ -313,7 +313,7 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
   "inLanguage": "ar",
   "description": "تطبيق أندرويد بيقرا الرابط اللي نسخته ويسألك تحمّله فيديو ولا صوت، مع مشغل موسيقى ومكتبة فيديوهات.",
   "url": "https://yassermohammedfi-del.github.io/loadly/",
-  "downloadUrl": "https://yassermohammedfi-del.github.io/loadly/Loadly-2.13.2-vc70.apk",
+  "downloadUrl": "https://yassermohammedfi-del.github.io/loadly/Loadly-2.13.4-vc72.apk",
   "image": "https://yassermohammedfi-del.github.io/loadly/app-icon.png",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EGP" }
 }
@@ -348,7 +348,7 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
         <h1>انسخ الرابط،<br><span class="hl">Loadly</span> هيحمّله.</h1>
         <p class="lead">فيديو أو صوت، من أي تطبيق. Loadly بيقرا آخر رابط نسخته ويسألك تحمّله إيه، وانت مش سايب مكانك. بتدخل بجوجل مرة واحدة، وبعدها كل حاجة تحمّلها بتفضل مربوطة بحسابك.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" id="heroDownload" href="Loadly-2.13.2-vc70.apk" download="Loadly.apk">
+          <a class="btn btn-primary" id="heroDownload" href="Loadly-2.13.4-vc72.apk" download="Loadly.apk">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
             <span class="dl-label" data-label="تحميل Loadly">تحميل Loadly</span>
             <span class="dl-fill" aria-hidden="true"></span>
@@ -545,15 +545,15 @@ footer{background:var(--cream);padding:44px 0 34px;border-top:1px solid rgba(34,
     <div class="wrap download-inner">
       <h2>نزّل Loadly دلوقتي</h2>
       <p class="sub">ملف واحد، تثبيت مباشر. بتدخل بجوجل مرة واحدة، وكل اللي تحمّله بيفضل على حسابك. أندرويد ٨ وأحدث.</p>
-      <a class="btn btn-primary" id="bigDownload" href="Loadly-2.13.2-vc70.apk" download="Loadly.apk">
+      <a class="btn btn-primary" id="bigDownload" href="Loadly-2.13.4-vc72.apk" download="Loadly.apk">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
         <span class="dl-label" data-label="تحميل Loadly">تحميل Loadly</span>
         <span class="dl-fill" aria-hidden="true"></span>
       </a>
       <div class="dl-meta">
-        <span id="dlVersion">الإصدار 2.13.2</span>
+        <span id="dlVersion">الإصدار 2.13.4</span>
         <span id="dlSize">الحجم 7.90 م.ب</span>
-        <span>SHA-256: <code id="dlSha">318a3fa9478ae7bcf68c7722da6bd894854888c13e8f331d084777898fb4d637</code></span>
+        <span>SHA-256: <code id="dlSha">6db2bdb9da71196ff266919f2cd0f5e4099365feecd3c52b4974c783e927057e</code></span>
       </div>
     </div>
     <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:-2px">
@@ -720,7 +720,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Keep the download honest: if the APK is not in place yet, say so instead of serving a 404.
 (function(){
   var links = [document.getElementById('heroDownload'), document.getElementById('bigDownload')];
-  fetch('Loadly-2.13.2-vc70.apk', {method:'HEAD'}).then(function(r){
+  fetch('Loadly-2.13.4-vc72.apk', {method:'HEAD'}).then(function(r){
     if (r.ok) {
       var len = r.headers.get('content-length');
       if (len) {
